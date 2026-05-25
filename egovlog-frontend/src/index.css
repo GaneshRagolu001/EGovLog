@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #070b14;
+  --color-bg-secondary: #0f172a;
+  --color-bg-card: rgba(15, 23, 42, 0.72);
+
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #64748b;
+
+  --color-accent: #6366f1;
+  --color-accent-light: #8b5cf6;
+  --color-cyan: #22d3ee;
+
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(99,102,241,.12), transparent 35%),
+    #070b14;
+  color: var(--color-text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+.glass-card,
+.card-premium,
+.stat-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(24px);
+  border-radius: 28px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.35);
+}
+
+.btn-primary {
+  height: 52px;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+  color: white;
+  font-weight: 600;
+  transition: .3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  height: 52px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+}
+
+.input-premium {
+  height: 56px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: white;
+  transition: .3s ease;
+}
+
+.input-premium:focus {
+  border-color: rgba(99,102,241,.7);
+  box-shadow: 0 0 0 4px rgba(99,102,241,.12);
+  outline: none;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg,#fff,#8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
